@@ -208,7 +208,7 @@ npm run db:studio        # Open Prisma Studio
 - **PascalCase** for components
 - **camelCase** for functions and variables
 
-See `CLAUDE.md` for detailed conventions and guidelines.
+Detailed January 2026 notes: `archive/2026-12/CLAUDE-2026-01.md` (history).
 
 ## 🔄 Development Workflow
 
@@ -238,7 +238,7 @@ This project uses a 4-phase development approach:
 
 ## 🤝 Contributing
 
-1. Read `CLAUDE.md` for detailed project documentation
+1. Read `CLAUDE.md` (short) and, for history, `archive/2026-12/CLAUDE-2026-01.md`
 2. Follow established code conventions
 3. Ensure TypeScript compiles without errors
 4. Add tests for new features
@@ -246,7 +246,7 @@ This project uses a 4-phase development approach:
 
 ## 📚 Documentation
 
-- **`CLAUDE.md`**: Comprehensive guide for AI assistants and developers
+- **`CLAUDE.md`**: short guide for AI assistants (January 2026 notes in `archive/2026-12/`)
 - **`/docs/api/`**: API documentation (planned)
 - **`/docs/widgets/`**: Widget development guide (planned)
 - **`/docs/architecture/`**: Architecture documentation (planned)
